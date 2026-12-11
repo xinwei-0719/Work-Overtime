@@ -549,6 +549,13 @@
   align-content: center;
 }
 
+.footer-links,
+.footer-info {
+    padding-left: 0;
+    margin-left: 0;
+    list-style: none;
+}
+
 .footer-links li,
 .footer-info li {
   margin-bottom: 6px;
