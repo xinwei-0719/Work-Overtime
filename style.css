@@ -101,12 +101,21 @@
 }
 
 .pill-nav {
-  background-color: #5D3C17; 
-  border-radius: 50px;      
-  padding: 10;               
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); 
-  overflow: hidden;
-  margin:left;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0;
+  margin: 0;
+  padding: 10;
+  list-style: none;
+  background-color: #5D3C17;
+  border-radius: 50px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
 }
 
 .pill-nav .nav-link {
@@ -316,7 +325,7 @@
 }
 
 .menu-img {
-  width: 250px;
+  width: 200px;
   height: 300px;
   object-fit: contain;
   margin: -150px auto 0 auto; 
@@ -332,7 +341,7 @@
 }
 
 .menu-desc {
-  font-size: 16p;
+  font-size: 16px;
   color: #EADBC8;
   line-height: 1.4;
   flex-grow: 1;
@@ -342,6 +351,34 @@
  font-family: "Lobster",sans-serif;
   font-size: 25px;
   text-align: center;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.delay-1 { 
+  transition-delay: 0.1s; 
+}
+
+.delay-2 { 
+  transition-delay: 0.25s; 
+}
+
+.delay-3 { 
+  transition-delay: 0.4s; 
+}
+
+.delay-4 { 
+  transition-delay: 0.55s; 
 }
 
 .hot-badge {
@@ -426,7 +463,7 @@
   background-color: #3c2716;
 }
 
-/*Gellery*/
+/*Gallery*/
 @keyframes gallery {
  0% {
     opacity: 0;
@@ -446,7 +483,7 @@
   color:#FFF5DB;
   font-family: "Lobster", sans-serif;
   text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-  font-size: clamp(3rem, 6vw, 5rem);
+  font-size: clamp(3rem, 6vw, 100px);
   animation: gallery 1.1s ease-in-out  alternate forwards;
 }
 
@@ -463,7 +500,6 @@
 .h-short {
   height: 500px;
 }
-
 
 .gallery-photo {
   width: 100%;
@@ -494,10 +530,12 @@
   overflow: hidden;
   white-space: nowrap;
 }
+
 .marquee-track {
   display: inline-block;
   animation: marqueeScroll 20s linear infinite;
 }
+
 @keyframes marqueeScroll {
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
@@ -678,3 +716,4 @@
   }
 }
 }
+
