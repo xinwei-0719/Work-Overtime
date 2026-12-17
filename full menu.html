@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Special Offer | Work Overtime</title>
+  <link rel="icon" type="image" href="img/icon.png" >
+
+  <!-- Bootstrap + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="menu.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100" id="page-home">
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg py-3 position-absolute top-0 start-0 w-100" style="z-index: 20;">
+    <div class="container-fluid position-relative">
+      <a class="navbar-brand mx-3 d-flex align-items-center" href="home.html">
+        <img src="menumain/logo.png" alt="Logo" width="50" height="40" class="d-inline-block align-item-center">
+        <span class="d-inline-block align-text-bottom mx-2 brand-text">
+          WORK<br>OVERTIME
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end" data-bs-backdrop="false" tabindex="-1" id="navbarNav">
+        <div class="offcanvas-header justify-content-end pb-0">
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <ul class="navbar-nav pill-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutus.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="help.html">Help</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="flex-grow-1">
+
+    <!-- ================= HERO ================= -->
+    <section class="so-hero">
+      <img class="so-hero-img" id="soHeroImg" src="menumain/offertop.png" alt="">
+      <h1 class="so-title" id="soTitle"><span id="soTitleText">SPECIAL<br>MENU</span></h1>
+    </section>
+
+    <!-- ================= CONTENT ================= -->
+    <section class="so-main" id="soMain">
+
+      
+      <nav class="so-cats" aria-label="Menu categories">
+        <button type="button" class="so-cat active" data-cat="offer"    aria-label="Special Offer"><i class="ic-offer"></i></button>
+        <button type="button" class="so-cat"        data-cat="beverage" aria-label="Beverage"><i class="ic-beverage"></i></button>
+        <button type="button" class="so-cat"        data-cat="food"     aria-label="Food"><i class="ic-food"></i></button>
+        <button type="button" class="so-cat"        data-cat="dessert"  aria-label="Dessert"><i class="ic-dessert"></i></button>
+      </nav>
+
+      <!-- Row 1 -->
+      <article class="dish d1">
+        <img class="dish-img" src="offer/1.png" alt="Berry Pie RM15">
+        <button type="button" class="click-btn" data-img="offer/1.png" data-alt="Berry Pie">CLICK HERE</button>
+      </article>
+
+      <article class="dish d2">
+        <img class="dish-img" src="offer/2.png" alt="Mushmallow Hot Choco RM12">
+        <button type="button" class="click-btn" data-img="offer/2.png" data-alt="Mushmallow Hot Choco">CLICK HERE</button>
+      </article>
+
+      <article class="dish d3">
+        <img class="dish-img" src="offer/3.png" alt="Christmas Beef Wellington RM30">
+        <button type="button" class="click-btn" data-img="offer/3.png" data-alt="Christmas Beef Wellington">CLICK HERE</button>
+      </article>
+
+      <!-- Row 2 -->
+      <article class="dish d4">
+        <img class="dish-img" src="offer/4.png" alt="Mint Pistachio Mocha RM10">
+        <button type="button" class="click-btn" data-img="offer/4.png" data-alt="Mint Pistachio Mocha">CLICK HERE</button>
+      </article>
+
+      <article class="dish d5">
+        <img class="dish-img" src="offer/5.png" alt="Matcha Christmas Tree RM20">
+        <button type="button" class="click-btn" data-img="offer/5.png" data-alt="Matcha Christmas Tree">CLICK HERE</button>
+      </article>
+
+      <article class="dish d6">
+        <img class="dish-img" src="offer/6.png" alt="Christmas Roasted Chicken RM45">
+        <button type="button" class="click-btn" data-img="offer/6.png" data-alt="Christmas Roasted Chicken">CLICK HERE</button>
+      </article>
+
+    </section>
+  </main>
+
+  
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-panel">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+      <img id="lightboxImg" src="offer/1.png" alt="">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer pt-5 pb-3">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row gy-4 text-center justify-content-between pb-4">
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="d-inline-flex align-item-center justify-content-center mb-2">
+            <img src="menumain/logo.png" alt="Work Overtime" style="height: 55px">
+            <div class="ms-2 text-start footer-brand-text">
+              WORK <br>OVERTIME
+            </div>
+          </div>
+          <p class="footer-slogan mb-0">
+            Take Your Time<br>Enjoy Your Moment
+          </p>
+        </div>
+
+        <!-- Explore -->
+        <div class="col-12 col-md-6 col-lg-2">
+          <h5 class="footer-heading">Explore</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+
+        <!-- Get In Touch -->
+        <div class="col-12 col-md-6 col-lg-2">
+          <h5 class="footer-heading">Get In Touch</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="help.html">Help</a></li>
+          </ul>
+        </div>
+
+        <!-- Visit Us -->
+        <div class="col-12 col-md-6 col-lg-2">
+          <h5 class="list-unstyled footer-heading">Visit Us</h5>
+          <ul class="footer-links">
+            <li>Mon - Friday</li>
+            <li>10am - 10pm</li>
+            <li>Sat - Sun</li>
+            <li>9am - 11pm</li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="col-12 col-md-12 col-lg-3">
+          <div class="footer-socials mb-3">
+            <a href="https://www.facebook.com/"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/explore?lang=en"><i class="bi bi-tiktok"></i></a>
+          </div>
+          <p class="footer-address mb-0">
+            No. 28, Jalan SS 15/4,<br>
+            47500 Subang Jaya,<br>
+            Selangor, Malaysia.
+          </p>
+        </div>
+      </div>
+
+      <hr class="footer-divider my-3">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center footer-bottom pt-1">
+        <p class="mb-2 mb-md-0">
+          © 2026 Work Overtime. All Rights Reserved. | Developed by Zi Ern, Xin Wei, Janice, Wen Hong
+        </p>
+        <div class="footer-legal">
+          <a href="#" class="me-4">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <script>
+    (function () {
+      var CATS = {
+        offer: [
+          ['offer/1.png', 'Berry Pie'], ['offer/2.png', 'Mushmallow Hot Choco'], ['offer/3.png', 'Christmas Beef Wellington'],
+          ['offer/4.png', 'Mint Pistachio Mocha'], ['offer/5.png', 'Matcha Christmas Tree'], ['offer/6.png', 'Christmas Roasted Chicken']
+        ],
+        beverage: [
+          ['coffee/1.png', 'Cappuccino'], ['coffee/2.png', 'Americanno'], ['coffee/3.png', 'Kinako Mochi Cocoa'],
+          ['coffee/4.png', 'Brown Sugar Latte'], ['coffee/5.png', 'Butter Cream Latte'], ['coffee/6.png', 'Matcha Latte']
+        ],
+        food: [
+          ['food/1.png', 'Creamy Smoke Duck Pasta'], ['food/2.png', 'Signature Charcoal Grilled Chicken'], ['food/3.png', 'Sunny Garlic Sausage Pasta'],
+          ['food/4.png', 'Golden Cheese Mushroom Mash'], ['food/5.png', 'Double Cheese Pepperoni Pizza'], ['food/6.png', 'Rustic Tomato Meat Pasta']
+        ],
+        dessert: [
+          ['dessert/1.png', 'Strawberry Yogurt Cake'], ['dessert/2.png', 'Strawberry Panna Cotta'], ['dessert/3.png', 'Strawberry Oreo Waffle'],
+          ['dessert/4.png', 'Tira Miss Uuuu'], ['dessert/5.png', 'Black Forest Chocolate Cheesecake'], ['dessert/6.png', 'Strawberry Parfait']
+        ]
+      };
+
+      var HERO = {
+        offer:    { img: 'menumain/offertop.png',    title: 'SPECIAL<br>MENU' },
+        beverage: { img: 'menumain/beveragetop.png', title: 'BEVERAGE' },
+        food:     { img: 'menumain/foodtop.png',     title: 'FOOD' },
+        dessert:  { img: 'menumain/desserttop.png',  title: 'DESSERT' }
+      };
+     
+      Object.keys(HERO).forEach(function (k) { new Image().src = HERO[k].img; });
+
+      var heroImg  = document.getElementById('soHeroImg');
+      var title    = document.getElementById('soTitle');
+      var titleTxt = document.getElementById('soTitleText');
+
+     
+      function setHero(key) {
+        heroImg.classList.add('fade');
+        title.classList.add('fade');
+        setTimeout(function () {
+          titleTxt.innerHTML = HERO[key].title;
+          function show() {
+            heroImg.classList.remove('fade');
+            title.classList.remove('fade');
+          }
+          heroImg.onload = show;
+          heroImg.src = HERO[key].img;
+          if (heroImg.complete) show();
+        }, 450);   
+      }
+
+      var main = document.getElementById('soMain');
+      var tabs = document.querySelectorAll('.so-cat');
+      var current = 'offer';
+      var busy = false;
+      var STEP = 70, DURATION = 550;   
+
+      function buildDish(i, item) {
+        var art = document.createElement('article');
+        art.className = 'dish d' + (i + 1);
+        art.innerHTML =
+          '<img class="dish-img" src="' + item[0] + '" alt="' + item[1] + '">' +
+          '<button type="button" class="click-btn" data-img="' + item[0] + '" data-alt="' + item[1] + '">CLICK HERE</button>';
+        return art;
+      }
+
+      function switchTo(key) {
+        if (key === current || busy) return;
+        busy = true;
+        tabs.forEach(function (t) { t.classList.toggle('active', t.dataset.cat === key); });
+        setHero(key);
+
+        
+        var oldCards = main.querySelectorAll('.dish');
+        oldCards.forEach(function (c, i) {
+          c.style.transitionDelay = (i * STEP) + 'ms';
+          c.classList.add('leave');
+        });
+
+        setTimeout(function () {
+          oldCards.forEach(function (c) { c.remove(); });
+
+          
+          var newCards = CATS[key].map(function (item, i) {
+            var el = buildDish(i, item);
+            el.classList.add('enter');
+            main.appendChild(el);
+            return el;
+          });
+          void main.offsetWidth;   
+          newCards.forEach(function (c, i) {
+            c.style.transitionDelay = (i * STEP) + 'ms';
+            c.classList.remove('enter');
+          });
+
+          setTimeout(function () { current = key; busy = false; },
+                     DURATION + (newCards.length - 1) * STEP + 60);
+        }, DURATION + (oldCards.length - 1) * STEP + 60);
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () { switchTo(tab.dataset.cat); });
+      });
+    })();
+  </script>
+
+  <script>
+    
+    (function () {
+      var main = document.getElementById('soMain');
+      var box = document.getElementById('lightbox');
+      var img = document.getElementById('lightboxImg');
+
+      function openBox(src, alt) {
+        img.src = src;
+        img.alt = alt || '';
+        box.classList.add('open');
+        box.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeBox() {
+        box.classList.remove('open');
+        box.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      main.addEventListener('click', function (e) {
+        var btn = e.target.closest('.click-btn');
+        if (btn) openBox(btn.dataset.img, btn.dataset.alt);
+      });
+      document.getElementById('lightboxClose').addEventListener('click', closeBox);
+      box.addEventListener('click', function (e) { if (e.target === box) closeBox(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeBox(); });
+    })();
+  </script>
+</body>
+</html>
