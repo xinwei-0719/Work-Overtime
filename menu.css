@@ -686,6 +686,31 @@ main a { text-decoration: none; color: inherit; }
     border-radius: 40px;
     font-size: 14px;
   }
+  
+  .tiles {
+    left: calc(var(--u) * 580); 
+    top: calc(var(--u) * 485);
+    gap: calc(var(--u) * 12);
+  }
+
+  .tile {
+    width: calc(var(--u) * 130);  
+    height: calc(var(--u) * 130);
+    border-radius: calc(var(--u) * 32);
+  }
+
+  .tile img {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: calc(var(--u) * 120); 
+    height: calc(var(--u) * 120);
+  }
+
+  .tile-text {
+    font-size: calc(var(--u) * 18);
+  }
+
 }
 
 /* ========== CHRISTMAS ========== */
@@ -779,7 +804,7 @@ main a { text-decoration: none; color: inherit; }
   margin: 0 0 calc(var(--u) * 24);
   font-family: "Lobster", cursive;
   font-weight: 400;
-  font-size: calc(var(--u) * 58);
+  font-size: calc(var(--u) * 68);
   line-height: 1.08;
   color: var(--pink-deep);
   text-shadow: 0 calc(var(--u) * 2) calc(var(--u) * 6) rgba(242, 64, 126, .15);
@@ -788,7 +813,8 @@ main a { text-decoration: none; color: inherit; }
 .xmas-sub {
   margin: calc(var(--u) * 14) 0 calc(var(--u) * 6);
   font-weight: 700;
-  font-size: calc(var(--u) * 17);
+  font-size: calc(var(--u) * 24);
+  font-family:"Helvetica", sans-serif;
   line-height: 1.4;
   letter-spacing: 0.06em; 
   color: var(--pink-deep);
@@ -797,7 +823,8 @@ main a { text-decoration: none; color: inherit; }
 .xmas-body {
   margin: 0 0 calc(var(--u) * 10);
   font-weight: 500;
-  font-size: calc(var(--u) * 18); 
+  font-size: calc(var(--u) * 20); 
+  font-family:"Helvetica", sans-serif;
   line-height: 1.6;
   letter-spacing: 0.01em; 
   color: #5d3c17; 
@@ -958,7 +985,10 @@ main a { text-decoration: none; color: inherit; }
   cursor: pointer;
   transition: box-shadow .2s ease;
 }
-.click-btn:hover { box-shadow: 0 calc(var(--u) * 5) calc(var(--u) * 12) rgba(246, 100, 173, .45); }
+.click-btn:hover { 
+  box-shadow: 0 calc(var(--u) * 5) calc(var(--u) * 12) rgba(246, 100, 173, .45);
+  transform: scale(1.15);
+}
 
 .lightbox {
   position: fixed;
@@ -997,19 +1027,20 @@ main a { text-decoration: none; color: inherit; }
 .so-cat::after {
   content: attr(aria-label);
   position: absolute;
-  bottom: calc(var(--u) * -28);
+  bottom: calc(var(--u) * -38);
   left: 50%;
   transform: translateX(-50%) translateY(-4px);
   background: #ed6a97;
   color: #ffffff;
   font-family: var(--helv);
-  font-size: calc(var(--u) * 11);
+  font-size: calc(var(--u) * 14);
   font-weight: 700;
-  padding: calc(var(--u) * 3) calc(var(--u) * 10);
-  border-radius: 20px;
+  padding: calc(var(--u) * 5) calc(var(--u) * 35);
+  border-radius: 25px;
   white-space: nowrap;
   opacity: 0;
   pointer-events: none;
+  box-shadow: 0 3px 8px rgba(237, 106, 151, 0.3);
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
@@ -1018,13 +1049,6 @@ main a { text-decoration: none; color: inherit; }
   transform: translateX(-50%) translateY(0);
 }
 
-.dish-img {
-  transition: transform 0.35s cubic-bezier(.22, .9, .3, 1);
-}
-
-.dish:hover .dish-img {
-  transform: translateY(calc(var(--u) * -8)) rotate(2.5deg) scale(1.03);
-}
 
 
 
@@ -1035,13 +1059,14 @@ main a { text-decoration: none; color: inherit; }
 
 @media (max-width: 767px) {
   .so-hero {
-    height: 250px;
+    height: auto;
   }
 
   .so-hero-img {
+    position: relative;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    display: block;
   }
 
   .so-title {
