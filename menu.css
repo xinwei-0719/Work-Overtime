@@ -1230,7 +1230,7 @@ main a { text-decoration: none; color: inherit; }
     margin-left: -12%;
     display: block;
   }
-  
+
   .click-btn {
     position: relative;
     left: auto;
@@ -1246,7 +1246,6 @@ main a { text-decoration: none; color: inherit; }
     z-index: 2;
   }
 }
-
 
 .offer-label:active,
 .tile:active,
