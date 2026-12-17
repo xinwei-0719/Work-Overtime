@@ -1245,6 +1245,25 @@ main a { text-decoration: none; color: inherit; }
     font-size: 13px;
     z-index: 2;
   }
+    
+  .so-cats {
+    z-index: 20;
+  }
+
+ 
+  .so-cat::after {
+    font-size: 13px;
+    padding: 5px 14px;
+    bottom: -36px;
+  }
+
+  
+  .so-cat.active::after,
+  .so-cat:hover::after {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
 }
 
 .offer-label:active,
