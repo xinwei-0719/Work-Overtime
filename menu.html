@@ -14,6 +14,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <link href="https://cdnfonts.com" rel="stylesheet">
+
 
   <link rel="stylesheet" href="menu.css">
 </head>
@@ -88,8 +90,8 @@
     <section class="best">
       <h2 class="best-title">BEST SELLER</h2>
 
-      <div class="best-row reveal">
-        <article class="best-card">
+      <div class="best-row">
+        <article class="best-card reveal">
           <div class="best-img" style="background-image:url('menumain/best1.jpg')"></div>
           <h3 class="best-name">Asian Dolce Latte</h3>
           <a href="full menu.html" class="order-btn">
@@ -131,6 +133,7 @@
 
     <!-- ================= CHRISTMAS ================= -->
     <section class="xmas">
+      <div class="snow-container" aria-hidden="true"></div>
       <div class="xmas-inner">
         <img class="xmas-img" src="menumain/chrismas.jpg" alt="Christmas pastries">
         <div class="xmas-text">
@@ -213,8 +216,8 @@
           © 2026 Work Overtime. All Rights Reserved. | Developed by Zi Ern, Xin Wei, Janice, Wen Hong
         </p>
         <div class="footer-legal">
-          <a href="#" class="me-4">Terms of Use</a>
-          <a href="#">Privacy Policy</a>
+          <span class="me-4">Terms of Use</span>
+          <span>Privacy Policy </span>
         </div>
       </div>
     </div>
@@ -232,6 +235,44 @@
     }, { threshold: 0.15 });
 
       document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    const xmasSection = document.querySelector('.xmas');
+    const snowContainer = document.querySelector('.snow-container');
+    let snowInterval = null;
+
+    function createSnowflake() {
+      const flake = document.createElement('span');
+      flake.className = 'snowflake';
+      const icons = ['❄', '❅', '✦'];
+      flake.textContent = icons[Math.floor(Math.random() * icons.length)];
+
+      flake.style.left = Math.random() * 98 + '%';
+      flake.style.fontSize = (Math.random() * 14 + 14) + 'px';
+      const duration = Math.random() * 3 + 4;
+      flake.style.animationDuration = duration + 's';
+      flake.style.setProperty('--drift', (Math.random() * 80 - 40) + 'px');
+
+      snowContainer.appendChild(flake);
+      setTimeout(() => flake.remove(), duration * 1000);
+    }
+
+    const snowObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          if (!snowInterval) {
+            for (let i = 0; i < 8; i++) setTimeout(createSnowflake, i * 200);
+            snowInterval = setInterval(createSnowflake, 350);
+          }
+        } else {
+          clearInterval(snowInterval);
+          snowInterval = null;
+        }
+      });
+    }, { threshold: 0.1 });
+
+    if (xmasSection && snowContainer) {
+      snowObserver.observe(xmasSection);
+    }
+    
     </script>
 </body>
 </html>
